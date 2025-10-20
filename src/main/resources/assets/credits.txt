@@ -1,0 +1,4 @@
+Models: created by me from Blockbench.
+Textures: created by me from Piskel (https://www.piskelapp.com/p/create/sprite/),
+except for core.png (gradient I made from Blockbench), and bedrock_frame.png (edited bedrock.png through Blockbench).
+Shoutout to inventivetalent as well, who has a website that let me download Minecraft textures.

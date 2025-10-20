@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "idleify:block/replication_device"
+    }
+  }
+}

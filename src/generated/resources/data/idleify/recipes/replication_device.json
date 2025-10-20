@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "minecraft:blackstone"
+    },
+    "S": {
+      "item": "minecraft:chest"
+    },
+    "b": {
+      "item": "minecraft:stone_button"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "bSS",
+    "BCC"
+  ],
+  "result": {
+    "item": "idleify:replication_device"
+  },
+  "show_notification": true
+}

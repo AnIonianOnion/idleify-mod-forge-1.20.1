@@ -1,0 +1,35 @@
+{
+  "idleify.login.message": "Welcome back. You've been gone for %d hours and %d minutes.",
+  "idleify.bestiary_command": "Found %d %s entity types: ",
+  "idleify.command.help": "The Replication Device: an item generator with a mysterious power to generate items even while you're offline. It records collected items nearby for an hour, and then replicates them into its internal \"inventory.\"",
+  "idleify.error.stored_replication_device_not_found": "The Replication Device at your Replication Device's position can't be found. The chunk probably isn't loaded, or the device has been moved or destroyed.",
+  "idleify.error.stored_or_raytraced_device_not_found": "Replication Device not found. Can be found from where you look, and from data stored when you place down a Replication Device.",
+  "idleify.error.cannot_withdraw_because_of_item_entities_nearby": "You cannot withdraw right now because of at least five item stacks within the Replication Device, or 5 item stacks nearby.",
+  "idleify.error.item_is_not_in_storage": "The item you're trying to withdraw isn't stored inside the Replication Device.",
+  "idleify.error.cannot_withdraw_zero_items": "You just tried withdrawing 0 %s.",
+
+  "creativetab.idleify_tab": "Idle-ify Items",
+
+  "block.idleify.replication_device": "Replication Device",
+  "item.idleify.replication_wrench": "Replication Wrench",
+  "item.idleify.extrapolator_module": "Extrapolator Module",
+
+  "idleify.gui_button.pause.enabled": "Pauses the Replication Device, allowing you to withdraw items.",
+  "idleify.gui_button.record.enabled": "Starts the recording process for the Replication Device, which will take an hour. After it finishes, it will generate items based on what was absorbed. If there is a previous record for what items to generate, it will erase the record and create a new one.",
+  "idleify.gui_button.record_confirmation": "Press again to confirm recording progress.",
+  "idleify.gui_button.resume.enabled": "Resumes the Replication Device, going back to generating.",
+  "idleify.gui_button.skip.enabled": "Skips the recording process for the Replication Device and begins generating items. If there is an Extrapolator in the Extrapolator slot (top left of the menu), it will take the time that's passed, and the items that's absorbed, and extrapolate the rate to 1 hour.",
+  "idleify.replication_device.panel.item_amount_format": "%d",
+
+  "idleify.screen.request_item.title": "Request Item",
+  "idleify.screen.request_item.hint": "Up to 3456 items can be withdrawn at a time.",
+
+  "idleify.screen.confirm_rerecord.title": "Confirm Re-record",
+  "idleify.confirm_rerecord.description": "By pressing confirm, you agree to rerecord data used for item generation. Data about what items to generate every hour will be erased.",
+
+
+  "generic.error_message.player_not_found": "Player not found.",
+  "duration.format": "%dd %dh %dm %ds",
+  "button_text.confirm": "Confirm",
+  "button_text.cancel": "Cancel"
+}

@@ -1,0 +1,4 @@
+Button textures, stage indicators and progress bars created by me via Paint.net
+GUI inventory background taken from stitching Minecraft's inventory and chest slots, enchantment panel
+    thru https://inventivetalent.org/projects/mcassets/
+    (click Github icon at bottom to access assets)
